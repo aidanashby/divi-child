@@ -1,0 +1,65 @@
+/*
+Theme Name: Divi Child
+Theme URI:
+Description: Child theme for Divi
+Author: Aidan Ashby
+Author URI: https://lucidrhino.design/
+Template: Divi
+Version: 1.0.0
+Requires at least: 6.0
+Requires PHP: 7.4
+Text Domain: divi-child
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+*/
+
+/* Import parent theme styles */
+@import url("../Divi/style.css");
+
+
+/* Theme colours */
+:root {
+  /* Dark green */
+  --dark-green: #0a3d2e;
+  --dark-green-rgb: 10, 61, 46;
+
+  /* Main theme green */
+  --green: #00ab52;
+  --green-rgb: 0, 171, 82;
+
+  /* Pink */
+  --pink: #ffacff;
+  --pink-rgb: 255, 172, 255;
+
+  /* Yellow */
+  --yellow: #ffe42d;
+  --yellow-rgb: 255, 228, 45;
+
+  /* Orange */
+  --orange: #ff5414;
+  --orange-rgb: 255, 84, 20;
+
+  /* Light grey */
+  --light-grey: #f3f3eb;
+  --light-grey-rgb: 243, 243, 235;
+	
+  /* Light green */
+  --light-green: #e8f1ec;
+  --light-green-rgb: 232, 241, 236;
+}
+
+
+/* Cursor selection colours */
+::-moz-selection {background: var(--green); color: white;}
+::selection {background: var(--green); color: white;}
+
+
+/* Scroll to top button */
+.et_pb_scroll_top.et-visible, .et_pb_scroll_top.et-hidden {
+	background: var(--green);
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+	border: 3px solid white;
+    border-right: none;
+}
+
